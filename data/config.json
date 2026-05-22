@@ -1,0 +1,12 @@
+{
+  "keywords": [
+    "國民小學"
+  ],
+  "regions": [
+    "桃園"
+  ],
+  "procurement_category": "不限",
+  "check_interval_minutes": 60,
+  "enable_notification": true,
+  "max_results": 50
+}

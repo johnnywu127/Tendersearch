@@ -1,0 +1,5 @@
+pyinstaller
+requests
+plyer
+pystray
+pillow
